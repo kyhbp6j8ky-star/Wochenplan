@@ -1,4 +1,4 @@
-const CACHE = 'familyhub-v3-hormone-signal-1';
+const CACHE = 'familyhub-v3-hormone-signal-3';
 const ASSETS = ['./','./index.html','./handy-export.js','./manifest.json','./apple-touch-icon.png'];
 self.addEventListener('install', event => event.waitUntil(
   caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting())

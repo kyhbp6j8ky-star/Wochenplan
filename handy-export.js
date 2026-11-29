@@ -23,7 +23,7 @@
   }
   function download(){
     const b=new Blob([JSON.stringify(currentData(),null,2)],{type:'application/json'}),u=URL.createObjectURL(b),a=document.createElement('a');
-    a.href=u;a.download='FamilyHub-Wochenplan.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+    a.href=u;a.download='iphone_plan.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
   }
   function desktop(){
     const t=document.querySelector('#plan .toolbar');if(!t||document.getElementById('exportViewerPlan'))return;

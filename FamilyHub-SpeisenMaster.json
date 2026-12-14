@@ -1201,6 +1201,20 @@
         "Hauptspeise"
       ],
       "ingredients": []
+    },
+    {
+      "id": "K079",
+      "name": "Hackfleisch",
+      "type": "Beilage",
+      "category": "Fleisch",
+      "usage": [
+        "Beilage",
+        "Zutat"
+      ],
+      "ingredients": [],
+      "source": [
+        "FamilyHub Eingabemaske"
+      ]
     }
   ],
   "dropdownBasis": {
